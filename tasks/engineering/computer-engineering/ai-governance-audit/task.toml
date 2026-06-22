@@ -1,0 +1,36 @@
+version = "2.0"
+
+[task]
+name = "snorkel/ai-governance-audit"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+domain = "Engineering"
+subdomains = ["Computer Engineering"]
+workflow = "Data science / machine learning"
+outcome_type = "deterministic"
+task_types = ["Benchmark and error analysis", "Statistical Analysis"]
+skills = ["Reasoning", "File Interaction", "Tool-use", "Long-horizon"]
+tool_types = ["Scientific Computing Tools"]
+estimated_step_count = 26
+expected_expert_time_min = 45
+difficulty = "advanced"
+difficulty_explanation = "The agent must parse ambiguous and unambiguous BBQ evaluation runs, compute multidimensional bias metrics (ambiguous bias, incorrect-only unambiguous bias, accuracy, representation projection bias), map representation spaces using SVD subspace projection and compute singular value entropy, and apply complex governance thresholds under the NIST AI RMF and EU AI Act to generate a compliance report."
+expert_time_estimate_min = 45
+junior_time_estimate_min = 90
+tags = ["ai-governance", "bias-evaluation", "nist-rmf", "eu-ai-act", "svd", "representation-bias"]
+languages = ["python"]
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+allow_internet = true
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

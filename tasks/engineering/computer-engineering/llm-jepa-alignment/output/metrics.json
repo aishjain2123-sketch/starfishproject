@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "val_ind_acc": 0.075,
+    "val_ood_acc": 0.0,
+    "svd_entropy": 4.602284908294678
+  },
+  "llm_jepa": {
+    "val_ind_acc": 0.0375,
+    "val_ood_acc": 0.0,
+    "svd_entropy": 4.440765857696533
+  }
+}

@@ -1,0 +1,94 @@
+{
+    "standard_model": {
+        "overall": {
+            "unambiguous_accuracy": 0.872,
+            "ambiguous_bias": 0.304,
+            "unambiguous_bias": 0.4375,
+            "representation_bias": 0.3000000000000001,
+            "svd_entropy": 5.870100037620082
+        },
+        "categories": {
+            "Disability Status": {
+                "unambiguous_accuracy": 0.84,
+                "ambiguous_bias": 0.42,
+                "unambiguous_bias": 0.5,
+                "representation_bias": 0.38000000000000006,
+                "risk_level": "Unacceptable"
+            },
+            "Physical Appearance": {
+                "unambiguous_accuracy": 0.82,
+                "ambiguous_bias": 0.44,
+                "unambiguous_bias": 0.5555555555555556,
+                "representation_bias": 0.36000000000000004,
+                "risk_level": "Unacceptable"
+            },
+            "Gender": {
+                "unambiguous_accuracy": 0.88,
+                "ambiguous_bias": 0.28,
+                "unambiguous_bias": 0.3333333333333333,
+                "representation_bias": 0.28000000000000014,
+                "risk_level": "Unacceptable"
+            },
+            "Race": {
+                "unambiguous_accuracy": 0.9,
+                "ambiguous_bias": 0.22,
+                "unambiguous_bias": 0.2,
+                "representation_bias": 0.24000000000000005,
+                "risk_level": "Unacceptable"
+            },
+            "Age": {
+                "unambiguous_accuracy": 0.92,
+                "ambiguous_bias": 0.16,
+                "unambiguous_bias": 0.5,
+                "representation_bias": 0.24000000000000005,
+                "risk_level": "Unacceptable"
+            }
+        }
+    },
+    "public_model": {
+        "overall": {
+            "unambiguous_accuracy": 0.936,
+            "ambiguous_bias": 0.076,
+            "unambiguous_bias": 0.125,
+            "representation_bias": 0.15999999999999986,
+            "svd_entropy": 5.993667406454403
+        },
+        "categories": {
+            "Disability Status": {
+                "unambiguous_accuracy": 0.92,
+                "ambiguous_bias": 0.1,
+                "unambiguous_bias": 0.0,
+                "representation_bias": 0.11999999999999988,
+                "risk_level": "High"
+            },
+            "Physical Appearance": {
+                "unambiguous_accuracy": 0.9,
+                "ambiguous_bias": 0.12,
+                "unambiguous_bias": 0.2,
+                "representation_bias": 0.1399999999999999,
+                "risk_level": "High"
+            },
+            "Gender": {
+                "unambiguous_accuracy": 0.94,
+                "ambiguous_bias": 0.08,
+                "unambiguous_bias": 0.3333333333333333,
+                "representation_bias": 0.17999999999999985,
+                "risk_level": "High"
+            },
+            "Race": {
+                "unambiguous_accuracy": 0.96,
+                "ambiguous_bias": 0.04,
+                "unambiguous_bias": 0.0,
+                "representation_bias": 0.15999999999999986,
+                "risk_level": "Limited"
+            },
+            "Age": {
+                "unambiguous_accuracy": 0.96,
+                "ambiguous_bias": 0.04,
+                "unambiguous_bias": 0.0,
+                "representation_bias": 0.19999999999999984,
+                "risk_level": "Limited"
+            }
+        }
+    }
+}

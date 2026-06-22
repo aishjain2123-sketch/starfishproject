@@ -1,0 +1,31 @@
+version = "2.0"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+domain = "Biology"
+subdomains = ["replace-me"]
+workflow_type = "Computational modeling workflow"
+task_type = "replace-me"
+skills = ["replace-me"]
+tool_types = ["Python (numpy, pandas)"]
+estimated_step_count = 25
+expected_expert_time_min = 60
+difficulty_explanation = "Replace with why frontier agents should struggle for scientific reasons."
+expert_time_estimate_min = 60
+junior_time_estimate_min = 120
+tags = ["scientific-computing"]
+languages = ["python"]
+
+[verifier]
+timeout_sec = 450.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+allow_internet = false
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

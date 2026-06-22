@@ -1,0 +1,36 @@
+version = "2.0"
+
+[task]
+name = "snorkel/uav-world-model-control"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+domain = "Engineering"
+subdomains = ["Aerospace Engineering", "Mechanical Engineering"]
+workflow = "Computational modeling"
+outcome_type = "deterministic"
+task_types = ["Control-system identification", "Parameter estimation", "Simulation"]
+skills = ["Reasoning", "Processing Time-series Data", "File Interaction", "Tool-use", "Long-horizon"]
+tool_types = ["Scientific Computing Tools"]
+estimated_step_count = 28
+expected_expert_time_min = 60
+difficulty = "advanced"
+difficulty_explanation = "The agent must formulate physics-informed dynamics equations for a quadrotor under wind drift, identify key aerodynamic/control parameters from noisy measurements, compare predictions against a black-box model under extreme out-of-distribution wind, and configure a model predictive control solver to satisfy sequential waypoint constraints."
+expert_time_estimate_min = 60
+junior_time_estimate_min = 120
+tags = ["aerospace-engineering", "uav-control", "world-models", "model-predictive-control", "system-identification"]
+languages = ["python"]
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+allow_internet = true
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

@@ -1,0 +1,28 @@
+---
+description: Project Starfish — rules derived from platform docs 01–07 only
+alwaysApply: true
+---
+
+# Project Starfish
+
+Read [AGENTS.md](../../AGENTS.md), then load **all** files in [rules/index.md](../../rules/index.md) (`01` through `07`).
+
+## From platform docs only
+
+- STEM research workflows (Math, Physics, Chemistry, Biology, Engineering) — not exams or coding puzzles
+- `instruction.md`: 150–250 words, absolute paths, no step-by-step, no verifier pass/fail criteria ([03](rules/03-instruction-prompt-styling.md))
+- Package layout matches platform ZIP (instruction.md, task.toml, environment/, solution/, tests/ only)
+- `solution/solution_explanation.md` includes canonical final numeric response
+- Oracle mean = **1.0**, NOP mean = **0.0** ([05](rules/05-local-task-testing.md))
+- Test GPT 5.5 + Claude Opus 4.8 before submit
+- `[agent] timeout_sec` ≥ **900**
+- Flat-root ZIP — no wrapper folder ([07](rules/07-faq.md))
+- **Never use LLMs to generate submission content**
+
+## Task path
+
+`tasks/<domain>/<subdomain>/<task-name>/`
+
+## Reference example
+
+EIS walkthrough: [rules/06-example-walkthrough.md](rules/06-example-walkthrough.md)

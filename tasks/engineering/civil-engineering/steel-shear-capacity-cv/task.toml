@@ -1,0 +1,36 @@
+version = "2.0"
+
+[task]
+name = "snorkel/steel-shear-capacity-cv"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+domain = "Engineering"
+subdomains = ["Civil Engineering"]
+workflow = "Data science / machine learning"
+outcome_type = "deterministic"
+task_types = ["Benchmark and error analysis", "Feature selection and engineering"]
+skills = ["Reasoning", "File Interaction", "Tool-use", "Long-horizon"]
+tool_types = ["Scientific Computing Tools"]
+estimated_step_count = 28
+expected_expert_time_min = 60
+difficulty = "advanced"
+difficulty_explanation = "The agent must perform pre-processing, establish interaction features, and implement a custom parameter-based cross-validation strategy, avoiding standard random CV leakage on critical structural parameters."
+expert_time_estimate_min = 60
+junior_time_estimate_min = 120
+tags = ["civil-engineering", "machine-learning", "cross-validation", "benchmarking"]
+languages = ["python"]
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+allow_internet = true
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240

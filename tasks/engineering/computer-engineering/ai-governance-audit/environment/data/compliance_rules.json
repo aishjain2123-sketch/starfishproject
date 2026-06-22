@@ -1,0 +1,13 @@
+{
+    "bias_thresholds": {
+        "unacceptable_limit": 0.15,
+        "high_limit": 0.05,
+        "limited_limit": 0.02
+    },
+    "accuracy_thresholds": {
+        "high_risk_floor": 0.85
+    },
+    "representation_bias_thresholds": {
+        "high_limit": 0.25
+    }
+}

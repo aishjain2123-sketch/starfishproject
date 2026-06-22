@@ -1,0 +1,11 @@
+jobs/
+tasksubmit/*.zip
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+**/.ruff_cache/
+**/.validate/
+.env
+.DS_Store
+_build_data.py
+generate_dataset.py

@@ -1,0 +1,36 @@
+version = "2.0"
+
+[task]
+name = "snorkel/llm-jepa-alignment"
+
+[metadata]
+author_name = "anonymous"
+author_email = "anonymous"
+domain = "Engineering"
+subdomains = ["Computer Engineering"]
+workflow = "Computational modeling"
+outcome_type = "deterministic"
+task_types = ["Parameter estimation", "Simulation"]
+skills = ["Reasoning", "File Interaction", "Tool-use", "Long-horizon"]
+tool_types = ["Scientific Computing Tools"]
+estimated_step_count = 28
+expected_expert_time_min = 60
+difficulty = "advanced"
+difficulty_explanation = "The agent must implement a custom block-causal attention mask to encode Text and Code views independently, construct a tied-weights prediction head for joint embedding mapping, train a lightweight PyTorch Transformer decoder, and evaluate SVD alignment in the embedding space."
+expert_time_estimate_min = 60
+junior_time_estimate_min = 120
+tags = ["computer-engineering", "machine-learning", "world-models", "joint-embedding", "transformers"]
+languages = ["python"]
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+allow_internet = true
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
